@@ -25,6 +25,7 @@
       <module fileurl="file://$PROJECT_DIR$/ManagementStates/ParkingLot/WithDesignPattern - Parking Lot/WithDesignPattern - Parking Lot.iml" filepath="$PROJECT_DIR$/ManagementStates/ParkingLot/WithDesignPattern - Parking Lot/WithDesignPattern - Parking Lot.iml" />
       <module fileurl="file://$PROJECT_DIR$/ManagingStates/TrafficLight/WithDesignPattern - TrafficLight/WithDesignPattern - TrafficLight.iml" filepath="$PROJECT_DIR$/ManagingStates/TrafficLight/WithDesignPattern - TrafficLight/WithDesignPattern - TrafficLight.iml" />
       <module fileurl="file://$PROJECT_DIR$/ManagingStates/VendingMachine/WithDesignPatterns/WithDesignPatterns.iml" filepath="$PROJECT_DIR$/ManagingStates/VendingMachine/WithDesignPatterns/WithDesignPatterns.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CommunicationAndMessaging/NotificationSystem/Simple/NotificationSystem-Simple.iml" filepath="$PROJECT_DIR$/CommunicationAndMessaging/NotificationSystem/Simple/NotificationSystem-Simple.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/lld.iml" filepath="$PROJECT_DIR$/.idea/lld.iml" />
       <module fileurl="file://$PROJECT_DIR$/ManagingStates/VendingMachine/simple/simple.iml" filepath="$PROJECT_DIR$/ManagingStates/VendingMachine/simple/simple.iml" />
     </modules>
