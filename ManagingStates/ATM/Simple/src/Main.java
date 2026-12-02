@@ -1,7 +1,7 @@
-import core.ATM;
-import core.BankService;
-import exceptions.ATMException;
-import models.Transaction;
+import exception.ATMException;
+import model.Transaction;
+import service.ATM;
+import service.BankService;
 
 void main() {
     ATM atm = new ATM();

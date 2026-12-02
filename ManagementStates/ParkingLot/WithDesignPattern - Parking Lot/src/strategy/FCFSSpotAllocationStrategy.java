@@ -1,8 +1,8 @@
 package strategy;
 
-import models.ParkingFloor;
-import models.ParkingSpot;
-import models.Vehicle;
+import model.ParkingFloor;
+import model.ParkingSpot;
+import model.Vehicle;
 
 import java.util.List;
 

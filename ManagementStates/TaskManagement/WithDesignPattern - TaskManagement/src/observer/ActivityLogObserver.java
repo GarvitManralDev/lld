@@ -1,7 +1,7 @@
 package observer;
 
-import entities.ActivityLog;
-import entities.Task;
+import model.ActivityLog;
+import model.Task;
 
 import java.util.ArrayList;
 import java.util.HashMap;

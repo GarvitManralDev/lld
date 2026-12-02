@@ -1,7 +1,7 @@
-import core.Elevator;
-import core.ElevatorSystem;
 import enums.Direction;
-import exceptions.ElevatorException;
+import exception.ElevatorException;
+import model.Elevator;
+import service.ElevatorSystem;
 
 // Moves the car stop by stop until it has nothing left to do
 void serveAllStops(ElevatorSystem system, Elevator elevator) {

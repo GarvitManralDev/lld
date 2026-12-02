@@ -1,3 +1,4 @@
+import service.SearchAutocomplete;
 import strategy.AlphabeticalRanking;
 import strategy.FrequencyBasedRanking;
 

@@ -1,6 +1,6 @@
 package observer;
 
-import entities.Task;
+import model.Task;
 
 // tells the assignee about every change to their task
 public class NotificationObserver implements TaskObserver {

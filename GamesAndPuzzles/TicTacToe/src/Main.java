@@ -1,6 +1,5 @@
-import entities.Game;
 import enums.Symbol;
-
+import service.Game;
 
 void main() {
     Game game = new Game(3,"Garvit", Symbol.X,"Ayush", Symbol.O);

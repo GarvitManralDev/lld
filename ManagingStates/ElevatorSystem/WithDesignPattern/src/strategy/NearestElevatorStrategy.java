@@ -1,9 +1,9 @@
 package strategy;
 
-import core.Elevator;
 import enums.Direction;
 import enums.ElevatorState;
-import exceptions.ElevatorException;
+import exception.ElevatorException;
+import model.Elevator;
 
 import java.util.List;
 

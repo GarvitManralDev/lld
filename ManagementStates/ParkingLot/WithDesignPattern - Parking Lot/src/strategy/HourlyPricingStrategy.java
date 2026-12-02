@@ -1,6 +1,6 @@
 package strategy;
 
-import models.ParkingTicket;
+import model.ParkingTicket;
 
 import java.time.Duration;
 

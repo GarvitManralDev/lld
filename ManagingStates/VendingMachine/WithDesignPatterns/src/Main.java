@@ -1,5 +1,5 @@
-import entities.VendingMachine;
 import enums.Coin;
+import service.VendingMachine;
 
 void main() {
     VendingMachine machine = VendingMachine.getInstance();

@@ -1,6 +1,6 @@
 package strategy;
 
-import entities.Task;
+import model.Task;
 
 import java.util.List;
 

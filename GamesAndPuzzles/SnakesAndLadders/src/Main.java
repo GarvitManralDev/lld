@@ -1,7 +1,7 @@
-import entities.Game;
-import entities.Ladder;
-import entities.Player;
-import entities.Snake;
+import model.Ladder;
+import model.Player;
+import model.Snake;
+import service.Game;
 
 void main() {
 

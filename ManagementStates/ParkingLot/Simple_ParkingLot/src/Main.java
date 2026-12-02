@@ -1,6 +1,7 @@
 import enums.VehicleSize;
-import exceptions.ParkingException;
-import models.*;
+import exception.ParkingException;
+import model.*;
+import service.*;
 
 import java.util.List;
 

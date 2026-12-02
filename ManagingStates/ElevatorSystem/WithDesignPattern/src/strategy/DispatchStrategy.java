@@ -1,7 +1,7 @@
 package strategy;
 
-import core.Elevator;
 import enums.Direction;
+import model.Elevator;
 
 import java.util.List;
 

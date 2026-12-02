@@ -1,3 +1,5 @@
+import model.Person;
+
 // Builder pattern demo
 
 void main() {

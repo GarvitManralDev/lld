@@ -1,7 +1,7 @@
-import core.Intersection;
-import core.TrafficControlSystem;
 import enums.Direction;
 import enums.LightColor;
+import model.Intersection;
+import service.TrafficControlSystem;
 
 // Runs the city for some seconds, printing the time before each tick
 void runFor(TrafficControlSystem city, int seconds, int startTime) {

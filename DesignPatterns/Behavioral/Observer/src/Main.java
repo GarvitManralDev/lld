@@ -1,3 +1,7 @@
+import observer.Observer1;
+import observer.Observer2;
+import service.Subject;
+
 void main() {
 
     Subject s1 = new Subject();

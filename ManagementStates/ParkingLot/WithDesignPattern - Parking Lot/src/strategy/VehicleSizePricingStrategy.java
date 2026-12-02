@@ -1,7 +1,7 @@
 package strategy;
 
 import enums.VehicleSize;
-import models.ParkingTicket;
+import model.ParkingTicket;
 
 import java.time.Duration;
 import java.util.Map;

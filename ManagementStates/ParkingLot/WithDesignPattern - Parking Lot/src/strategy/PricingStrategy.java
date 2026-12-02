@@ -1,6 +1,6 @@
 package strategy;
 
-import models.ParkingTicket;
+import model.ParkingTicket;
 
 public interface PricingStrategy {
     double calculateFee(ParkingTicket ticket);

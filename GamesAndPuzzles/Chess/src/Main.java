@@ -1,7 +1,7 @@
 import enums.Color;
-import models.Game;
-import models.Player;
-import pieces.Coordinate;
+import model.Coordinate;
+import model.Player;
+import service.Game;
 
 // Fool's Mate: the fastest checkmate in chess, black wins in 2 moves.
 // Rows: 0 = black's back row, 7 = white's back row. Columns: 0 = a-file ... 7 = h-file.

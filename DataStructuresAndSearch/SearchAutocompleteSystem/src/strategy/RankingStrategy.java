@@ -1,6 +1,6 @@
 package strategy;
 
-import data.Suggestion;
+import model.Suggestion;
 
 import java.util.List;
 

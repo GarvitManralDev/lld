@@ -1,7 +1,8 @@
-import entities.*;
 import enums.TaskPriority;
 import enums.TaskStatus;
-import exceptions.TaskException;
+import exception.TaskException;
+import model.*;
+import service.*;
 
 import java.time.LocalDate;
 import java.util.List;

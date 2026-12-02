@@ -1,4 +1,4 @@
-import models.BloomFilter;
+import service.BloomFilter;
 
 // Bloom filter demo: a URL blacklist sized for 1,000 URLs with a 1% false positive rate
 void main() {

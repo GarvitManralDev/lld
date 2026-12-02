@@ -1,7 +1,5 @@
-import core.Intersection;
-import core.TrafficControlSystem;
-import enums.Direction;
-import enums.LightColor;
+import model.Intersection;
+import service.TrafficControlSystem;
 
 void main() {
     // Scenario 1: one intersection goes through a full cycle

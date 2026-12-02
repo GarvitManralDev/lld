@@ -1,6 +1,6 @@
 package observer;
 
-import entities.Task;
+import model.Task;
 
 public interface TaskObserver {
     void update(Task task, String event);
