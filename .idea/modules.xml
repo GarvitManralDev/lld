@@ -28,6 +28,7 @@
       <module fileurl="file://$PROJECT_DIR$/CommunicationAndMessaging/NotificationSystem/Simple/NotificationSystem-Simple.iml" filepath="$PROJECT_DIR$/CommunicationAndMessaging/NotificationSystem/Simple/NotificationSystem-Simple.iml" />
       <module fileurl="file://$PROJECT_DIR$/CommunicationAndMessaging/NotificationSystem/WithDesignPattern/NotificationSystem-WithDesignPattern.iml" filepath="$PROJECT_DIR$/CommunicationAndMessaging/NotificationSystem/WithDesignPattern/NotificationSystem-WithDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/FinancialAndPaymentSystems/Splitwise/Simple/Splitwise-Simple.iml" filepath="$PROJECT_DIR$/FinancialAndPaymentSystems/Splitwise/Simple/Splitwise-Simple.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FinancialAndPaymentSystems/Splitwise/WithDesignPattern/Splitwise-WithDesignPattern.iml" filepath="$PROJECT_DIR$/FinancialAndPaymentSystems/Splitwise/WithDesignPattern/Splitwise-WithDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/lld.iml" filepath="$PROJECT_DIR$/.idea/lld.iml" />
       <module fileurl="file://$PROJECT_DIR$/ManagingStates/VendingMachine/simple/simple.iml" filepath="$PROJECT_DIR$/ManagingStates/VendingMachine/simple/simple.iml" />
     </modules>
